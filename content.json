@@ -1,0 +1,14 @@
+
+{
+  "heroTitle": "Black & White",
+  "heroText": "Street photography. Quiet moments. Printed with intention.",
+  "photos": [
+    { "id": 1, "title": "Untitled, Zagreb", "year": "2023", "price": 120, "imageUrl": "/images/zagreb.jpg", "stripePriceId": "price_XXXXXXXX" },
+    { "id": 2, "title": "Untitled, Berlin", "year": "2022", "price": 120, "imageUrl": "/images/berlin.jpg", "stripePriceId": "price_XXXXXXXX" },
+    { "id": 3, "title": "Untitled, Paris", "year": "2024", "price": 150, "imageUrl": "/images/paris.jpg", "stripePriceId": "price_XXXXXXXX" }
+  ],
+  "books": [
+    { "id": 1, "title": "Shadows of the Street", "year": "2021", "price": 45, "imageUrl": "/images/book-shadows.jpg", "stripePriceId": "price_XXXXXXXX" },
+    { "id": 2, "title": "Quiet Cities", "year": "2024", "price": 55, "imageUrl": "/images/book-quiet.jpg", "stripePriceId": "price_XXXXXXXX" }
+  ]
+}
